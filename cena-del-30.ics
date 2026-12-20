@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//In-Betweens//Cena del 30//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cena-del-30-2026@dgompe.github.io
+DTSTAMP:20261220T212500Z
+DTSTART;TZID=Europe/Madrid:20261230T180000
+DTEND;TZID=Europe/Madrid:20261230T235900
+SUMMARY:In-Betweens · Cena del 30
+LOCATION:Casa de Piña
+DESCRIPTION:Nuestro paso por el mundo es limitado y la vida está en los in
+ -betweens.\n\nDress code: business formal.\nTrae tu carta del amigo invisi
+ ble\, tu gratitud\, tu momento más bonito de 2026 y una canción para el 
+ karaoke.\n\nTodo en https://dgompe.github.io/dinner2026/
+URL:https://dgompe.github.io/dinner2026/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana: Cena del 30. Carta del amigo invisible lista?
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Cena del 30 en 2 horas. Business formal.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
